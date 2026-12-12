@@ -90,14 +90,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.paypal.com.ico",
     "slug": "pay-pal",
     "status": "down",
-    "uptime": "94.99%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "62.66%",
+    "uptime": "94.98%",
+    "uptimeDay": "94.39%",
+    "uptimeWeek": "61.88%",
     "uptimeMonth": "39.75%",
-    "uptimeYear": "94.26%",
+    "uptimeYear": "94.25%",
     "time": 553,
     "timeDay": 207,
-    "timeWeek": 310,
+    "timeWeek": 312,
     "timeMonth": 306,
     "timeYear": 530,
     "dailyMinutesDown": {
@@ -136,7 +136,7 @@
       "2026-12-09": 141,
       "2026-12-11": 714,
       "2026-12-10": 779,
-      "2026-12-12": 1
+      "2026-12-12": 81
     }
   },
   {
@@ -392,7 +392,7 @@
       "2026-08-02": 1440,
       "2026-08-01": 1440,
       "2026-07-31": 1440,
-      "2026-12-12": 726,
+      "2026-12-12": 807,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
