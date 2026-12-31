@@ -13,7 +13,7 @@
     "time": 138,
     "timeDay": 114,
     "timeWeek": 92,
-    "timeMonth": 90,
+    "timeMonth": 89,
     "timeYear": 95,
     "dailyMinutesDown": {
       "2026-01-18": 17,
@@ -34,7 +34,7 @@
     "time": 187,
     "timeDay": 169,
     "timeWeek": 191,
-    "timeMonth": 180,
+    "timeMonth": 177,
     "timeYear": 182,
     "dailyMinutesDown": {}
   },
@@ -73,8 +73,8 @@
     "time": 634,
     "timeDay": 710,
     "timeWeek": 595,
-    "timeMonth": 680,
-    "timeYear": 641,
+    "timeMonth": 673,
+    "timeYear": 640,
     "dailyMinutesDown": {
       "2026-01-19": 20,
       "2026-01-22": 18
@@ -85,17 +85,17 @@
     "url": "https://www.paypal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.paypal.com.ico",
     "slug": "pay-pal",
-    "status": "down",
-    "uptime": "94.60%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "87.14%",
-    "uptimeMonth": "80.43%",
-    "uptimeYear": "93.55%",
-    "time": 540,
-    "timeDay": 367,
-    "timeWeek": 339,
-    "timeMonth": 348,
-    "timeYear": 509,
+    "status": "up",
+    "uptime": "94.56%",
+    "uptimeDay": "81.64%",
+    "uptimeWeek": "84.52%",
+    "uptimeMonth": "79.55%",
+    "uptimeYear": "93.50%",
+    "time": 541,
+    "timeDay": 582,
+    "timeWeek": 384,
+    "timeMonth": 358,
+    "timeYear": 510,
     "dailyMinutesDown": {
       "2026-11-06": 298,
       "2026-11-07": 25,
@@ -140,7 +140,8 @@
       "2026-12-25": 310,
       "2026-12-27": 557,
       "2026-12-29": 428,
-      "2026-12-30": 0
+      "2026-12-31": 114,
+      "2026-12-30": 151
     }
   },
   {
@@ -152,7 +153,7 @@
     "uptime": "0.04%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.04%",
     "time": 68,
     "timeDay": 90,
@@ -371,14 +372,14 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
       "2026-08-05": 1281,
       "2026-08-04": 1440,
       "2026-08-03": 1440,
       "2026-08-02": 1440,
       "2026-08-01": 1440,
       "2026-07-31": 1440,
-      "2026-12-30": 1290,
+      "2026-12-31": 114,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -541,8 +542,8 @@
     "time": 1178,
     "timeDay": 1789,
     "timeWeek": 1791,
-    "timeMonth": 1596,
-    "timeYear": 1176,
+    "timeMonth": 1580,
+    "timeYear": 1175,
     "dailyMinutesDown": {
       "2026-01-31": 44,
       "2026-04-07": 54
@@ -562,7 +563,7 @@
     "time": 325,
     "timeDay": 141,
     "timeWeek": 95,
-    "timeMonth": 105,
+    "timeMonth": 106,
     "timeYear": 341,
     "dailyMinutesDown": {
       "2026-01-16": 77
@@ -582,8 +583,8 @@
     "time": 187,
     "timeDay": 276,
     "timeWeek": 208,
-    "timeMonth": 137,
-    "timeYear": 190,
+    "timeMonth": 135,
+    "timeYear": 189,
     "dailyMinutesDown": {
       "2026-01-10": 30,
       "2026-03-17": 59,
@@ -605,8 +606,8 @@
     "time": 805,
     "timeDay": 560,
     "timeWeek": 534,
-    "timeMonth": 508,
-    "timeYear": 881,
+    "timeMonth": 498,
+    "timeYear": 882,
     "dailyMinutesDown": {
       "2026-03-04": 79,
       "2026-03-07": 142,
@@ -628,7 +629,7 @@
     "time": 128,
     "timeDay": 164,
     "timeWeek": 98,
-    "timeMonth": 109,
+    "timeMonth": 108,
     "timeYear": 128,
     "dailyMinutesDown": {}
   }
