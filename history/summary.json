@@ -13,7 +13,7 @@
     "time": 138,
     "timeDay": 83,
     "timeWeek": 92,
-    "timeMonth": 89,
+    "timeMonth": 90,
     "timeYear": 94,
     "dailyMinutesDown": {
       "2026-01-18": 17,
@@ -34,7 +34,7 @@
     "time": 187,
     "timeDay": 137,
     "timeWeek": 175,
-    "timeMonth": 180,
+    "timeMonth": 177,
     "timeYear": 181,
     "dailyMinutesDown": {}
   },
@@ -52,7 +52,7 @@
     "time": 189,
     "timeDay": 164,
     "timeWeek": 200,
-    "timeMonth": 190,
+    "timeMonth": 185,
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-04-25": 110,
@@ -73,7 +73,7 @@
     "time": 633,
     "timeDay": 417,
     "timeWeek": 604,
-    "timeMonth": 668,
+    "timeMonth": 664,
     "timeYear": 639,
     "dailyMinutesDown": {
       "2026-01-19": 20,
@@ -86,15 +86,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.paypal.com.ico",
     "slug": "pay-pal",
     "status": "up",
-    "uptime": "94.45%",
-    "uptimeDay": "44.30%",
+    "uptime": "94.46%",
+    "uptimeDay": "52.38%",
     "uptimeWeek": "79.64%",
-    "uptimeMonth": "78.14%",
+    "uptimeMonth": "78.17%",
     "uptimeYear": "93.35%",
     "time": 539,
-    "timeDay": 213,
+    "timeDay": 236,
     "timeWeek": 380,
-    "timeMonth": 355,
+    "timeMonth": 356,
     "timeYear": 506,
     "dailyMinutesDown": {
       "2026-11-06": 298,
@@ -159,7 +159,7 @@
     "time": 68,
     "timeDay": 70,
     "timeWeek": 69,
-    "timeMonth": 52,
+    "timeMonth": 53,
     "timeYear": 65,
     "dailyMinutesDown": {
       "2026-07-30": 1377,
@@ -378,7 +378,7 @@
       "2026-08-02": 1440,
       "2026-08-01": 1440,
       "2026-07-31": 1440,
-      "2027-01-01": 676,
+      "2027-01-01": 1135,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -543,7 +543,7 @@
     "time": 1180,
     "timeDay": 1230,
     "timeWeek": 1714,
-    "timeMonth": 1598,
+    "timeMonth": 1592,
     "timeYear": 1178,
     "dailyMinutesDown": {
       "2026-01-31": 44,
@@ -564,7 +564,7 @@
     "time": 324,
     "timeDay": 124,
     "timeWeek": 100,
-    "timeMonth": 104,
+    "timeMonth": 103,
     "timeYear": 340,
     "dailyMinutesDown": {
       "2026-01-16": 77
@@ -584,7 +584,7 @@
     "time": 186,
     "timeDay": 62,
     "timeWeek": 189,
-    "timeMonth": 135,
+    "timeMonth": 138,
     "timeYear": 189,
     "dailyMinutesDown": {
       "2026-01-10": 30,
@@ -598,23 +598,23 @@
     "url": "https://roblox.com",
     "icon": "https://icons.duckduckgo.com/ip3/roblox.com.ico",
     "slug": "roblox",
-    "status": "down",
-    "uptime": "99.87%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.89%",
-    "time": 817,
-    "timeDay": 3740,
-    "timeWeek": 1334,
-    "timeMonth": 702,
-    "timeYear": 896,
+    "status": "up",
+    "uptime": "99.80%",
+    "uptimeDay": "68.14%",
+    "uptimeWeek": "95.45%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "99.80%",
+    "time": 816,
+    "timeDay": 2615,
+    "timeWeek": 1226,
+    "timeMonth": 692,
+    "timeYear": 895,
     "dailyMinutesDown": {
       "2026-03-04": 79,
       "2026-03-07": 142,
       "2026-03-08": 58,
       "2026-03-09": 304,
-      "2027-01-01": 0
+      "2027-01-01": 459
     }
   },
   {
@@ -631,7 +631,7 @@
     "time": 128,
     "timeDay": 95,
     "timeWeek": 101,
-    "timeMonth": 107,
+    "timeMonth": 106,
     "timeYear": 127,
     "dailyMinutesDown": {}
   }
